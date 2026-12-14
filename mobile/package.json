@@ -25,7 +25,7 @@
     "react-dom": "19.3.0"
   },
   "devDependencies": {
-    "@capacitor/cli": "8.5.3",
+    "@capacitor/cli": "8.7.1",
     "@openai/codex": "0.161.0",
     "@playwright/test": "1.64.0",
     "@types/node": "26.6.4",
