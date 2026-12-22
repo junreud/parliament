@@ -16,7 +16,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest>=8,<10", "black>=25,<27", "isort>=6,<10"]
 aws = ["boto3>=1.35,<2", "pymysql>=1.1,<2"]
-pdf = ["pypdf>=5,<7"]
+pdf = ["pypdf>=5,<8"]
 
 [project.scripts]
 parliament-worker = "parliament_worker.cli:main"
